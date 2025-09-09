@@ -1,0 +1,94 @@
+.home-container {
+  max-width: 100%;
+  margin: 0;
+  padding: 1rem;
+  font-family: "Segoe UI", Roboto, sans-serif;
+  color: #1f2937;
+  background-color: #ffffff;
+}
+
+.home-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.home-header h1 {
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: #1e40af;
+}
+
+.home-header p {
+  font-size: 20px;
+  color: #4b5563;
+  margin-top: 0.5rem;
+}
+
+.divider {
+  border: none;
+  border-top: 1px solid #e5e7eb;
+  margin: 1.5rem 0;
+}
+
+.home-posts {
+  display: flex;
+  text-align: left; 
+  font-size: 20px;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.no-posts {
+  text-align: center;
+  font-style: italic;
+  color: #9ca3af;
+}
+article {
+  padding: 1rem 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+article:last-child {
+  border-bottom: none; /* remove line after the last post */
+}
+
+article h2 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #1e3a8a;
+  margin-bottom: 0.3rem;
+}
+
+article p {
+  font-size: 0.95rem;
+  color: #000000;
+  margin: 0.3rem 0;
+}
+article {
+  padding: 1rem 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+article:last-child {
+  border-bottom: none;
+}
+
+article h2 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #1e3a8a;
+  margin-bottom: 0.3rem;
+}
+
+article p:nth-of-type(1) {
+  color: #9ca3af; /* light grey */
+  font-size: 0.85rem;
+  margin: 0.2rem 0;
+}
+
+article p:nth-of-type(2) {
+  color: #111827; /* black */
+  font-size: 1rem;
+  font-weight: 400;
+  margin-top: 0.3rem;
+}

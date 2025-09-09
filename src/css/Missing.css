@@ -1,0 +1,51 @@
+/* Missing.css – Robot Spotlight 404 Style */
+
+.missing-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: #121212;
+  padding: 2rem;
+  gap: 2rem;
+  color: white;
+  flex-wrap: wrap;
+}
+
+.text-content {
+  max-width: 400px;
+  text-align: left;
+}
+
+.text-content h1 {
+  font-size: 5rem;
+  color: #ff4d4d;
+  margin-bottom: 0.5rem;
+}
+
+.text-content h2 {
+  font-size: 1.5rem;
+  color: #ddd;
+  margin-bottom: 1.5rem;
+}
+
+.home-link {
+  padding: 0.7rem 1.4rem;
+  background-color: #ff4d4d;
+  color: white;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.home-link:hover {
+  background-color: #e03a3a;
+}
+
+.img-content img {
+  width: 300px;
+  max-width: 100%;
+  filter: drop-shadow(0 0 15px rgba(255, 255, 255, 0.1));
+}
